@@ -34,7 +34,7 @@ Narzędzie wykorzystuje protokół **ESC/P-R** oraz tryb **IEEE 1284.4** do nawi
    python freedom.py
 
 
-   ⚖️ DISCLAIMER (OSTRZEŻENIE)
+⚖️ DISCLAIMER (OSTRZEŻENIE)
 Ten projekt ma charakter czysto edukacyjny i badawczy (Reverse Engineering).
 
 Robisz to na własną odpowiedzialność.
